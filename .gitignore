@@ -1,0 +1,32 @@
+# Config with credentials - never commit
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Log output
+*.log
+key_log.txt
+systeminfo.txt
+clipboard.txt
+audio.wav
+screenshot.png
+webCamera.png
+e_*.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
